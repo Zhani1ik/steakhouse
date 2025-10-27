@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Steakhouse - Лучшие стейки в городе</title>
+   <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="spinner"></div>
+            <div class="preloader-text">PRIME STEAKHOUSE</div>
+        </div>
+    </div>
+
+    <div class="scroll-progress"></div>
+
+    <header>
+        <div class="logo">PRIME</div>
+        <nav>
+            <a href="#menu">Меню</a>
+            <a href="#stats">О нас</a>
+            <a href="#faq">FAQ</a>
+            <a href="#reservation">Бронь</a>
+        </nav>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>PRIME STEAKHOUSE</h1>
+            <p>Искусство приготовления стейков</p>
+            <p class="typing-text">Премиальное мясо • Выдержка 28 дней</p>
+            <a href="#reservation" class="cta-button">Забронировать стол</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2 class="section-title">Наше меню</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-card-inner">
+                    <img src="./images/stejk-ribaj-na-kosti-1.jpg" alt="Рибай">
+                    <div class="menu-card-content">
+                        <h3>Рибай на кости</h3>
+                        <p>Сочный стейк из мраморной говядины с жировыми прожилками, 400г</p>
+                        <div class="price">3 500 ₽</div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-inner">
+                    <img src="./images/tomagavk-stejk-1.jpeg" alt="Томагавк">
+                    <div class="menu-card-content">
+                        <h3>Томагавк</h3>
+                        <p>Впечатляющий стейк на длинной кости, идеален для компании, 1200г</p>
+                        <div class="price">8 900 ₽</div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-inner">
+                    <img src="./images/file-minon-s-vinnym-sousom-1.jpeg" alt="Филе-миньон">
+                    <div class="menu-card-content">
+                        <h3>Филе-миньон</h3>
+                        <p>Нежнейший стейк из центральной части вырезки, 250г</p>
+                        <div class="price">4 200 ₽</div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-inner">
+                    <img src="./images/newyork-steak1.png" alt="Нью-Йорк">
+                    <div class="menu-card-content">
+                        <h3>Нью-Йорк стрип</h3>
+                        <p>Классический стейк с насыщенным мясным вкусом, 350г</p>
+                        <div class="price">3 800 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats">
+        <h2 class="section-title">Наши достижения</h2>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number" data-target="15">0</div>
+                <div class="stat-label">Лет опыта</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="50000">0</div>
+                <div class="stat-label">Довольных гостей</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="12">0</div>
+                <div class="stat-label">Наград</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="98">0</div>
+                <div class="stat-label">% положительных отзывов</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tabs">
+        <h2 class="section-title">Наша философия</h2>
+        <div class="tab-buttons">
+            <button class="tab-button active" data-tab="quality">Качество</button>
+            <button class="tab-button" data-tab="tradition">Традиции</button>
+            <button class="tab-button" data-tab="innovation">Инновации</button>
+        </div>
+        <div class="tab-content active" id="quality">
+            <p>Мы используем только отборное мясо премиум-класса с мраморностью не ниже Prime. Каждый отруб проходит тщательный отбор и выдерживается по специальной технологии сухой выдержки в течение 28 дней при строго контролируемых условиях температуры и влажности.</p>
+        </div>
+        <div class="tab-content" id="tradition">
+            <p>Наши мастера-грильмейстеры бережно хранят традиции классической американской стейк-культуры, сочетая их с лучшими европейскими практиками. Каждый стейк готовится на настоящем угольном гриле при температуре 400°C для создания идеальной корочки.</p>
+        </div>
+        <div class="tab-content" id="innovation">
+            <p>Мы постоянно совершенствуем технологии приготовления, используя современное оборудование Josper и sous-vide для достижения идеальной прожарки. Наша винная карта насчитывает более 200 позиций, подобранных сомелье специально к стейкам.</p>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <h2 class="section-title">Частые вопросы</h2>
+        <div class="accordion-item">
+            <div class="accordion-header">
+                <span>Какие степени прожарки вы готовите?</span>
+                <span class="accordion-icon">▼</span>
+            </div>
+            <div class="accordion-content">
+                Мы готовим все классические степени прожарки: Rare (с кровью), Medium Rare (слабой прожарки), Medium (средней прожарки), Medium Well (почти прожаренный) и Well Done (полностью прожаренный). Рекомендуем Medium Rare для максимального раскрытия вкуса мраморного мяса.
+            </div>
+        </div>
+        <div class="accordion-item">
+            <div class="accordion-header">
+                <span>Нужно ли бронировать стол заранее?</span>
+                <span class="accordion-icon">▼</span>
+            </div>
+            <div class="accordion-content">
+                Мы настоятельно рекомендуем бронировать столик заранее, особенно на выходные дни и вечернее время. Вы можете забронировать стол через форму на сайте, по телефону или через наше мобильное приложение.
+            </div>
+        </div>
+        <div class="accordion-item">
+            <div class="accordion-header">
+                <span>Есть ли у вас винная карта?</span>
+                <span class="accordion-icon">▼</span>
+            </div>
+            <div class="accordion-content">
+                Да! Наша винная карта насчитывает более 200 позиций вин из разных стран мира. Наш сомелье с радостью поможет подобрать идеальное вино к вашему стейку. У нас представлены как классические сорта, так и редкие коллекционные вина.
+            </div>
+        </div>
+        <div class="accordion-item">
+            <div class="accordion-header">
+                <span>Какое время работы ресторана?</span>
+                <span class="accordion-icon">▼</span>
+            </div>
+            <div class="accordion-content">
+                Мы работаем ежедневно с 12:00 до 00:00. Кухня принимает последние заказы за 30 минут до закрытия. По особым случаям возможно продление работы - обсуждается индивидуально.
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="reservation">
+        <h2 class="section-title">Забронировать стол</h2>
+        <div class="form-container">
+            <form id="reservationForm">
+                <div class="form-group">
+                    <label for="name">Ваше имя *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="date">Дата *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Время *</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Количество гостей *</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Особые пожелания</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>✓ Заявка отправлена!</h2>
+            <p>Спасибо за бронирование! Наш менеджер свяжется с вами в ближайшее время для подтверждения.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Prime Steakhouse. Все права защищены.</p>
+        <p>Адрес: г. Алматы, пр. Достык 123 | Тел: +7 (727) 123-45-67</p>
+    </footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
